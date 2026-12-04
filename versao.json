@@ -1,0 +1,11 @@
+{
+ "versao": "3.4",
+ "build": 34,
+ "obrigatoria": false,
+ "notas": "- Novo nome e logo: Prime Gestor\n- Painel: Clientes vencidos, vencem hoje e amanhã agora são clicáveis\n- Renovação: novo campo de data de vencimento",
+ "arquivo": "app-34.enc",
+ "sha256": "1ac10578efcecfcf7664e5d9a4d344a3fd8d7ec51fb996bf441fe80576434c6b",
+ "tamanho": 1376981,
+ "minNativo": 1,
+ "download": ""
+}
