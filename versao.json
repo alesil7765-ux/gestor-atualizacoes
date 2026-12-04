@@ -1,11 +1,11 @@
 {
- "versao": "3.5",
- "build": 35,
+ "versao": "3.5.1",
+ "build": 36,
  "obrigatoria": false,
- "notas": "- Nova logo Prime Gestor (menu lateral, tela Sobre e ícone)\n- Painel: vencidos, vencem hoje e amanhã clicáveis\n- Renovação: campo de data de vencimento",
- "arquivo": "app-35.enc",
- "sha256": "724047b29c2567b3d722a54c944c12e4cd2f26d5d5acd5ec51ca6090230dea0f",
- "tamanho": 1381781,
+ "notas": "- Logo Prime Gestor mantida (versão 3.4)\n- Painel: vencidos, vencem hoje e amanhã clicáveis\n- Renovação: campo de data de vencimento",
+ "arquivo": "app-36.enc",
+ "sha256": "5aaa28d14af7f8240fe11c8b886ee427cc25d6f152ee31c87fb4f8535d360390",
+ "tamanho": 1376983,
  "minNativo": 1,
  "download": ""
 }
